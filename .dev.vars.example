@@ -1,0 +1,4 @@
+# For local testing (npx wrangler dev). Copy to .dev.vars and fill in; never commit .dev.vars.
+MINIFLUX_URL=http://localhost:8790
+MINIFLUX_API_KEY=test-api-key
+LOGIN_PASSWORD=correct-horse-battery

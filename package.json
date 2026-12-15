@@ -1,0 +1,25 @@
+{
+  "name": "miniflux-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Miniflux MCP server on Cloudflare Workers with OAuth sign-in, ported from tssujt/miniflux-mcp",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "cf dev",
+    "deploy": "cf deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.4.2",
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261210.1",
+    "cf": "^1.1.0",
+    "typescript": "^7.0.2",
+    "wrangler": "^4.173.1"
+  }
+}
